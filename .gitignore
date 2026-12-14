@@ -1,0 +1,8 @@
+# Archivos compilados de Java
+*.class
+/bin/
+*.llave
+*.cripto
+
+# Paquetes generados para compartir
+/*.zip
